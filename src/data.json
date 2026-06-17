@@ -1,0 +1,740 @@
+[
+  {
+    "id": "1",
+    "name": "Medicube Red Foam Cleanser 120ml",
+    "brand": "Medicube",
+    "category": "Facial Wash",
+    "price": 170000,
+    "description": "Red Foam Cleanser memberikan perawatan pembersihan mendalam untuk membantu meredakan kulit.\nDiformulasikan dengan 0.45% salicylic acid, pembersih ini membersihkan kulit secara menyeluruh sekaligus menenangkan dan membantu mengontrol sebum berlebih.\nKeunggulan\nRasakan busa yang kaya dan lembap untuk ...",
+    "image": "/images/image1.png"
+  },
+  {
+    "id": "2",
+    "name": "Medicube Red Serum 2.0 50ml",
+    "brand": "Medicube",
+    "category": "Serum",
+    "price": 400000,
+    "description": "Product Description:\nTelah diuji dermatologis dan bersifat tidak iritasi. Red Serum adalah serum perawatan kulit yang cocok untuk kulit sensitif dan berjerawat.\nMengontrol sebum, menjaga hidrasi kulit dan membuat tampilan kulit tampak halus.\nKey Ingredients :\n1. Ekstrak Japanese Prickly Ash\nMembantu...",
+    "image": "/images/image2.png"
+  },
+  {
+    "id": "3",
+    "name": "Product Description:",
+    "brand": "Medicube",
+    "category": "Toner",
+    "price": 200000,
+    "description": "Toner menenangkan dengan uji klinis rendah iritasi, cocok untuk kulit sensitif dan berjerawat\nMerawat kulit Anda sekaligus meninggalkannya lembut tanpa rasa lengket. Bersertifikat non-komedogenik, sehingga bisa digunakan tanpa khawatir pori tersumbat.\nHero Ingredients:\nOvalicin: mengontrol jerawat d...",
+    "image": "/images/image3.png"
+  },
+  {
+    "id": "4",
+    "name": "Medicube Red Cream 2.0 50ml",
+    "brand": "Medicube",
+    "category": "Moisturizer",
+    "price": 270000,
+    "description": "Medicube Red Cream 2.0 adalah krim perawatan kulit yang dirancang khusus untuk menenangkan kulit sensitif, iritasi, dan berjerawat. Dengan formula non-komedogenik yang ringan dan bebas bahan berbahaya, krim ini membantu meredakan kemerahan, mengontrol produksi minyak berlebih, serta memperkuat skin ...",
+    "image": "/images/image4.png"
+  },
+  {
+    "id": "5",
+    "name": "Medicube Deep Peptide Radiance Mask 27g (5 Sheet)",
+    "brand": "Medicube",
+    "category": "Sheet Mask",
+    "price": 200000,
+    "description": "Deskripsi : Medicube Deep Peptide Radiance Mask adalah masker wajah yang melembapkan, mengencangkan, dan mencerahkan kulit dalam satu langkah. Dengan kandungan Quadruple Peptide, Hyaluronic Acid, dan Niacinamide, kulit terasa lebih kenyal, halus, dan bercahaya hanya dalam 20 menit\nDirekomendasikan u...",
+    "image": "/images/image5.png"
+  },
+  {
+    "id": "6",
+    "name": "Acne Foam Cleanser Heartleaf Foam 150ml",
+    "brand": "Abib",
+    "category": "Facial Wash",
+    "price": 210000,
+    "description": "Perawatan lembut hipoalergenik\nPembersih jerawat asam ringan, Heartleaf foam\n✔Fungsi\n■Heartleaf\nPerawatan Heartleaf untuk kulit Anda!\nHeartleaf yang dipanen dari Gunung Jiri membantu menenangkan kulit agar tetap sehat dan bersih.\n■Perawatan masalah kulit\nSalicylic acid membantu memperbaiki kulit yan...",
+    "image": "/images/image6.png"
+  },
+  {
+    "id": "7",
+    "name": "“The power of Repair. Serum dengan Jericho Rose dan Bifida yang membantu perbaiki tekstur kulit dan menyamarkan pori”",
+    "brand": "Abib",
+    "category": "Serum",
+    "price": 230000,
+    "description": "✔ Fungsi:\nJERICHO ROSE EXTRACT – Dikenal sebagai Resurrection Plant, membantu menjaga kelembapan dan elastisitas kulit agar tampak lebih halus dan sehat.\nBIFIDA FERMENT COMPLEX – Menutrisi kulit, meningkatkan daya tahan kulit terhadap faktor eksternal, serta membantu meratakan warna kulit.\nLIGHT ESS...",
+    "image": "/images/image7.png"
+  },
+  {
+    "id": "8",
+    "name": "Heartleaf Calming Toner Skin Booster 200ml",
+    "brand": "Abib",
+    "category": "Toner",
+    "price": 450000,
+    "description": "Mengandung Heartleaf sebanyak 50.000ppm yang berasal dari Gunung Jiri, Korea Selatan, yang mampu untuk mengontrol produksi sebum dan membersihkan sel kulit mati. Menjadikan kulit tampak lebih sehat dan bersih.\nMolekul Hyaluronic Acid berukuran kecil dapat memberikan kelembapan yang intens pada kulit...",
+    "image": "/images/image8.png"
+  },
+  {
+    "id": "9",
+    "name": "Creme untuk menghidrasi kulit dengan sedum hyaluron",
+    "brand": "Abib",
+    "category": "Moisturizer",
+    "price": 240000,
+    "description": "Tekstur seperti gel yang menyegarkan yang melembabkan dan menyerap dengan cepat ke dalam kulit tanpa lengket. Ditambah teknologi some™ secara efektif meningkatkan daya rekat dan penyerapan kulit.\nCreme yang memanfaatkan sifat pelembap dari Sedum Sarmentosum untuk meredakan kulit kering, teriritasi, ...",
+    "image": "/images/image9.png"
+  },
+  {
+    "id": "10",
+    "name": "Airy Sunstick Smoothing Bar 23g",
+    "brand": "Abib",
+    "category": "Sunscreen",
+    "price": 150000,
+    "description": "1. Airy Sunstick Smoothing Bar adalah tabir surya berbentuk batangan yang portabel, lebar, dan ergonomis untuk wajah dan tubuh guna melindungi kulit Anda dari sinar UVA & UVB\n2. SPF 50+ Tahan Air selama 80 menit.\n3) Tabir surya yang sangat ringan tanpa rasa lengket. Tidak menggumpal bahkan setelah b...",
+    "image": "/images/image10.png"
+  },
+  {
+    "id": "11",
+    "name": "Masker ini dikemas dalam kemasan plastik bening, penuh dengan serum dengan nilai pH hampir mendekati kulit sehingga tidak menyebabkan iritasi. Serum yang diperkaya tinggi ini berasal dari sebotol ampul yang mengandung 1.000 ppm madu, propolis, dan Royal Jelly.",
+    "brand": "Abib",
+    "category": "Sheet Mask",
+    "price": 200000,
+    "description": "PH ringan serum membantu memperkuat kekebalan kulit dan menyesuaikan keseimbangan pH untuk menjaga kesehatan kulit. Mengandung banyak mineral dan vitamin untuk menyehatkan kulit...",
+    "image": "/images/image11.png"
+  },
+  {
+    "id": "12",
+    "name": "No.2 Deep Clean Fresh Cream Cleanser Bersihkan semua kotoran yang tersembunyi di kulit wajah tanpa meninggalkan rasa kering.",
+    "brand": "Numbuzin",
+    "category": "Facial Wash",
+    "price": 180000,
+    "description": "✨ Apa yang membuat produk ini spesial?\n✔️ Deep clean seperti namanya - Bahan pembersih alami yang dapat membersihkan pori-pori dengan busa krim yang lengket - Tekstur jenis krim menyegarkan dengan membersihkan secara kuat - Membersihkan tidak hanya riasan tetapi juga sebum dan sel kulit mati\n✔️ Mele...",
+    "image": "/images/image12.png"
+  },
+  {
+    "id": "13",
+    "name": "Dapat menyamarkan noda-noda hitam bekas jerawat.",
+    "brand": "Numbuzin",
+    "category": "Serum",
+    "price": 220000,
+    "description": "🧡Apa yang membuat produk ini spesial?\n✔️Skincare dengan vitamin\n- Menyamarkan bekas jerawat\n-Mencegah tanda-tanda penuaan kulit dengan serum vitamin yang menyegarkan\n✔️Vitamin ringan untuk kulit Anda\n-Serum perawatan kulit wajah yang dapat memberikan efek kulit tampak cerah.\n🧡Cocok untuk semua jenis...",
+    "image": "/images/image13.png"
+  },
+  {
+    "id": "14",
+    "name": "Merupakan produk renewal dari No.2 Thermal Water 89% Mineral Toner",
+    "brand": "Numbuzin",
+    "category": "Toner",
+    "price": 270000,
+    "description": "💖Apa yang membuat produk ini spesial?\n📍Menghidrasi kulit secara penuh optimal\n- Mengandung 89% thermal water hydratioin, mineral yang kaya akan thermal water Onsen-Sui merupakan jenis water yang dapat menghidrasi dan menjadikan kulit tampak bercahaya terasa lembab\n📍Hidrasi secara mendalam yang bergu...",
+    "image": "/images/image14.png"
+  },
+  {
+    "id": "15",
+    "name": "Moisturizer yang mengandung pantotheni acid (Vitamin B5) yang menghidrasi kulit dan menyerap minyak berlebih untuk memberikan efek menenangkan dan merawat skin barrier",
+    "brand": "Numbuzin",
+    "category": "Moisturizer",
+    "price": 250000,
+    "description": "🔷Apa yang membuat produk ini spesial?\n✔️Merawat skin barrier\n-Menyerap minyak berlebih\n-Dapat merawat kulit yang berjerawat\n✔️Kelembapan yang tahan lama\n-Merawat kelembapan dan juga memberikan efek menenangkan tanpa membuat kulit terasa kering\n-Tekstur ringan, seperti air tanpa menyebabkan hasil ber...",
+    "image": "/images/image15.png"
+  },
+  {
+    "id": "16",
+    "name": "Diperkaya dengan ekstrak Houttuynia Cordata, Centella Asiatica, dan akar Licorice (Glycyrrhiza Glabra) untuk menenangkan kulit yang iritasi, Membentuk lapisan pelembap untuk menjaga kelembapan kulit",
+    "brand": "Numbuzin",
+    "category": "Sunscreen",
+    "price": 200000,
+    "description": "Produk perawatan kulit premium dari Numbuzin...",
+    "image": "/images/image16.png"
+  },
+  {
+    "id": "17",
+    "name": "Serum dalam bentuk sheetmask yang mengandung ingredients fermentasi, berfungsi untuk merawat tekstur kulit",
+    "brand": "Numbuzin",
+    "category": "Sheet Mask",
+    "price": 220000,
+    "description": "💛Apa yang membuat produk ini spesial?\n✔️Sheetmask untuk merawat tekstur kulit dan menyamarkan tampilan pori-pori\n-Mengandung daun peppermint, green tea dan rosemary oil untuk menyamarkan tampilan pori-pori\n✔️Membantu memperhalus kulit\n-Mengandung bifida dan galactose untuk memperhalus kulit dan juga...",
+    "image": "/images/image17.png"
+  },
+  {
+    "id": "18",
+    "name": "Cleanser Foam yang Sedikit Asam untuk kulit sensitif yang menyesuaikan keseimbangan pH untuk menjaga kulit tetap sehat.",
+    "brand": "Mixsoon",
+    "category": "Facial Wash",
+    "price": 170000,
+    "description": "Bantu mencegah mikroorganisme bermanfaat terhapus tanpa merusak skin barrier. Cleanser tanpa membuat iritasi, sangat cocok untuk kulit sensitif.\nCleansing foam yang menenangkan dan melembapkan ini membantu menenangkan kulit berjerawat. Harga jual Rp 170.000...",
+    "image": "/images/image18.png"
+  },
+  {
+    "id": "19",
+    "name": "Essence ringan yang lembut, cocok untuk menenangkan dan meredakan kulit yang teriritasi. Untuk kulit yang lebih sehat, bercahaya, dan tampak seperti kaca (glass skin). Terbuat dari 100% Centella Asiatica yang ditanam secara khusus di lahan Mixsoon di Pulau Jeju, Korea.",
+    "brand": "Mixsoon",
+    "category": "Serum",
+    "price": 240000,
+    "description": "Melembapkan dan membantu menjaga kekencangan kulit dengan mendukung produksi kolagen.\nTersertifikasi Vegan. Bebas alkohol dan Fragrance...",
+    "image": "/images/image19.png"
+  },
+  {
+    "id": "20",
+    "name": "Menenangkan kulit yang teriritasi dengan kandungan 100% Ekstrak Heartleaf. Toner multifungsi ini mengeksfoliasi kotoran dari kulit sekaligus mengembalikan hidrasi.",
+    "brand": "Mixsoon",
+    "category": "Toner",
+    "price": 250000,
+    "description": "Memiliki formula yang cepat meresap tanpa meninggalkan rasa lengket.\nCocok digunakan bersama dengan Mixsoon Heartleaf Essence\nBebas alkohol dan fragrance....",
+    "image": "/images/image20.png"
+  },
+  {
+    "id": "21",
+    "name": "MIXSOON Bean Cream adalah moisturizer vegan mengandung ekstrak kedelai fermentasi dan lactobacillus yang memberikan hidrasi tahan lama serta membantu menjaga keseimbangan air/minyak pada kulit. Paduan fermentasi buah delima, barley, dan pir yang kaya vitamin C, E, serta flavonoid membantu meningkatkan vitalitas dan meregenerasi kulit. Berkat teksturnya yang padat, krim ini mampu menembus kulit secara mendalam dengan nutrisi kaya antioksidan tanpa meninggalkan rasa lengket.",
+    "brand": "Mixsoon",
+    "category": "Moisturizer",
+    "price": 380000,
+    "description": "⦿ Antioksidan dan agen anti-inflamasi yang kuat untuk kulit\n⦿ Dapat digunakan siang dan malam dalam rutinitas perawatan\n⦿ Direkomendasikan untuk kulit kering, kusam, dan normal\nMANFAAT\n⦿ Meningkatkan hidrasi\n⦿ Mengurangi sebum & sel kulit mati\n⦿ Menyeimbangkan tingkat pH kulit...",
+    "image": "/images/image21.png"
+  },
+  {
+    "id": "22",
+    "name": "MIXSOON Cica-Hyal Sun Stick adalah Sunscreen hybrid dalam bentuk stick dengan tekstur lembut dan ringan, mudah diratakan, serta nyaman digunakan untuk aktivitas sehari-hari, termasuk saat beraktivitas di luar ruangan. Mengandung kombinasi UV filter seperti Zinc Oxide, Diethylamino Hydroxybenzoyl Hexyl Benzoate, dan Ethylhexyl Triazone yang dirancang untuk membantu melindungi kulit dari paparan sinar buruk matahari. Diformulasikan dengan Centella Asiatica Extract, Centella Asiatica Leaf Extract, Centella Asiatica Root Extract, Asiaticoside, Asiatic Acid, Madecassoside, Madecassic Acid dan Hyaluronic Acid yang membantu menjaga kelembapan kulit, sehingga kulit terasa lebih nyaman dan terhidrasi. Dikemas secara praktis untuk memudahkan penggunaan ulang (reapply) kapan saja.",
+    "brand": "Mixsoon",
+    "category": "Sunscreen",
+    "price": 300000,
+    "description": "- Memberikan perlindungan tinggi terhadap sinar UV dengan SPF 50+ PA++++\n- Mengurangi kerutan akibat paparan sinar matahari\n- Mencerahkan noda gelap serta bekas jerawat.\n- Melembabkan dan menghidrasi kulit...",
+    "image": "/images/image22.png"
+  },
+  {
+    "id": "23",
+    "name": "Bifida Mask Pack memberikan hidrasi cepat dan mengurangi noda hitam pada kulit wajah.",
+    "brand": "Mixsoon",
+    "category": "Sheet Mask",
+    "price": 230000,
+    "description": "Mengandung 5000 ppm ekstrak fermentasi Bifida yang membantu memperkuat skin barrier, menutrisi, melembapkan, menghaluskan, dan memperbaiki kulit yang kering, kasar, dan rusak.\nDirekomendasikan untuk semua jenis kulit, terutama jika kulit kering, kusam, atau stres.\nMenggunakan Centella Face Mask dapa...",
+    "image": "/images/image23.png"
+  },
+  {
+    "id": "24",
+    "name": "Dr.Jart+ Cicapair Gentle Cleansing Foam 150ml      Estimasi",
+    "brand": "Dr. Jart+",
+    "category": "Facial Wash",
+    "price": 450000,
+    "description": "Cicapair Gentle Cleansing Foam adalah facial wash lembut yang dirancang untuk kulit sensitif. Formula cream-to-foam membantu mengangkat kotoran dan makeup ringan tanpa mengganggu skin barrier. Produk ini terkenal karena efek soothing dan tidak membuat kulit terasa tertarik setelah digunakan.\nKeunggu...",
+    "image": "/images/image24.png"
+  },
+  {
+    "id": "25",
+    "name": "Dr.Jart+ Cicapair Tiger Grass Serum (30ml).",
+    "brand": "Dr. Jart+",
+    "category": "Serum",
+    "price": 300000,
+    "description": "Menenangkan kulit yang mengalami inflamasi.\nMembantu mempercepat pemulihan skin barrier.\nHumectant Complex\nMemberikan hidrasi tanpa membuat kulit berat....",
+    "image": "/images/image25.png"
+  },
+  {
+    "id": "26",
+    "name": "Dr.Jart+ Ceramidin Skin Barrier Toner",
+    "brand": "Dr. Jart+",
+    "category": "Toner",
+    "price": 315000,
+    "description": "Ceramidin Skin Barrier Toner membantu memperkuat lapisan pelindung kulit dan menjaga kelembapan lebih lama.\nKeunggulan\nMemperkuat skin barrier\nHydrating toner\nCocok untuk kulit kering\nMengurangi rasa tertarik pada kulit\nHero Ingredients\nCeramide NP\nPanthenol...",
+    "image": "/images/image26.png"
+  },
+  {
+    "id": "27",
+    "name": "Dr.Jart+ Cicapair Tiger Grass Cream (50ml).",
+    "brand": "Dr. Jart+",
+    "category": "Moisturizer",
+    "price": 340000,
+    "description": "Mengandung madecassoside, asiaticoside, asiatic acid yang membantu mengurangi inflamasi.\nMembantu mempercepat proses pemulihan skin barrier.\nMengurangi tampilan kemerahan dan rasa perih pada kulit sensitif.                                                          Herbal Complex\nMemberikan efek sooth...",
+    "image": "/images/image27.png"
+  },
+  {
+    "id": "28",
+    "name": "Every Sun Day™ Ultra-Sheer Priming Sunscreen Stick SPF 40 PA+++. Hrga jual : 450.000",
+    "brand": "Dr. Jart+",
+    "category": "Sunscreen",
+    "price": 420000,
+    "description": "Jenis Kulit: Sensitif, Kombinasi, Kering, Normal, Berminyak\nMasalah Kulit: Kulit kering, Garis halus dan kerutan, Berminyak, Pori-pori yang terlihat...",
+    "image": "/images/image28.png"
+  },
+  {
+    "id": "29",
+    "name": "Dr Jart Official Dermask Vital Hydra Solution Pro Box Isi 5 | Hydrating Sheet Mask",
+    "brand": "Dr. Jart+",
+    "category": "Sheet Mask",
+    "price": 275000,
+    "description": "deskripsi : Sheet Mask dengan Asam Hyaluronic liposomized plus PENTAVITIN™ memberikan dorongan hidrasi sebesar 108% dan memperkuat skin barrier. Dapat menyamarkan tampilan garis-garis halus. Versi PRO dari Hydrating Face Mask Dr.Jart+....",
+    "image": "/images/image29.png"
+  },
+  {
+    "id": "30",
+    "name": "Dr.G pH Cleansing Gel Foam                                Dr.G pH Cleansing Gel Foam merupakan facial cleanser dengan pH seimbang yang membantu membersihkan kulit secara lembut tanpa merusak skin barrier. Formula gel-to-foam memberikan sensasi segar setelah mencuci wajah.",
+    "brand": "Dr.G",
+    "category": "Facial Wash",
+    "price": 180000,
+    "description": "Keunggulan\nLow pH cleanser\nMenjaga skin barrier\nCocok untuk kulit sensitif\nMembersihkan tanpa membuat kulit kering\nHero Ingredients\nPanthenol\nCentella Asiatica...",
+    "image": "/images/image30.png"
+  },
+  {
+    "id": "31",
+    "name": "Dr.G R.E.D Blemish Clear Soothing Active Essence (80ml).",
+    "brand": "Dr.G",
+    "category": "Serum",
+    "price": 230000,
+    "description": "Membantu mengurangi kemerahan dan iritasi akibat jerawat.\nNiacinamide\nMembantu mencerahkan bekas jerawat dan mengontrol minyak berlebih.\nPanthenol\nMembantu menjaga skin barrier dan kelembapan kulit....",
+    "image": "/images/image31.png"
+  },
+  {
+    "id": "32",
+    "name": "Dr.G R.E.D Blemish Clear Soothing Toner",
+    "brand": "Dr.G",
+    "category": "Toner",
+    "price": 225000,
+    "description": "Soothing toner yang membantu menenangkan kulit sensitif dan mengurangi kemerahan akibat iritasi maupun jerawat.\nKeunggulan\nCalming toner\nMengurangi kemerahan\nCocok untuk kulit sensitif\nMemberikan hidrasi ringan\nHero Ingredients\nCica Complex\nPanthenol...",
+    "image": "/images/image32.png"
+  },
+  {
+    "id": "33",
+    "name": "Dr.G R.E.D Blemish Clear Soothing Cream (70ml).",
+    "brand": "Dr.G",
+    "category": "Moisturizer",
+    "price": 250000,
+    "description": "Membantu meredakan jerawat yang meradang.\nMenenangkan kulit setelah terpapar panas dan polusi.\nMembantu memperkuat pertahanan kulit.\n🌱 Niacinamide\nMembantu mengontrol produksi minyak berlebih.\nMembantu mencerahkan bekas jerawat dan warna kulit yang tidak merata....",
+    "image": "/images/image33.png"
+  },
+  {
+    "id": "34",
+    "name": "Dr.G Green Mild Up Sun+ SPF50+ PA++++ - 35 ml",
+    "brand": "Dr.G",
+    "category": "Sunscreen",
+    "price": 519000,
+    "description": "Deskripsi ; Physical sunscreen untuk kulit sensitif. Sunscreen yang lembut dan menyegarkan dengan mild ingredients yang melindungi kulit dari sinar UV, panas, dan irritants...",
+    "image": "/images/image34.png"
+  },
+  {
+    "id": "35",
+    "name": "Dr.G R.E.D Blemish Cool Soothing Mask - 1ea | Masker Wajah 10 CICA Complex Hydrating Moisturizing",
+    "brand": "Dr.G",
+    "category": "Sheet Mask",
+    "price": 59000,
+    "description": "Deskripsi : Dr.G R.E.D Blemish Cool Soothing Mask merupakan masker yang berfungsi untuk :\n- melembapkan kulit yang kering\n- Mengandung Centella asiatica, Hyaluronic acid, Allantoin yang Menenangkan kulit sensitive, iritasi, kemerahan dan membuat kulit terasa halus dan segar.\nTekstur sheet nya terbua...",
+    "image": "/images/image35.png"
+  },
+  {
+    "id": "36",
+    "name": "AHC Premium Hydra B5 Cleansing Foam         Premium Hydra B5 Cleansing Foam membantu membersihkan wajah secara menyeluruh sambil menjaga kelembapan kulit. Kandungan Vitamin B5 membantu mengurangi rasa kering setelah mencuci wajah.",
+    "brand": "AHC",
+    "category": "Facial Wash",
+    "price": 175000,
+    "description": "Keunggulan\nHydrating cleanser\nMembersihkan hingga ke pori\nMenjaga kelembapan\nCocok untuk kulit normal dan kering\nHero Ingredients\nVitamin B5\nHyaluronic Acid...",
+    "image": "/images/image36.png"
+  },
+  {
+    "id": "37",
+    "name": "AHC Premium Hydra B5 Soother Serum (50ml).",
+    "brand": "AHC",
+    "category": "Serum",
+    "price": 220000,
+    "description": "Membantu memperbaiki skin barrier.\nMengurangi rasa kering dan iritasi.\nHyaluronic Acid\nMenghidrasi dan membuat kulit lebih kenyal.\nCeramide\nMembantu mengunci kelembapan kulit....",
+    "image": "/images/image37.png"
+  },
+  {
+    "id": "38",
+    "name": "AHC Hyaluronic Toner",
+    "brand": "AHC",
+    "category": "Toner",
+    "price": 185000,
+    "description": "Toner dengan kandungan hyaluronic acid yang membantu menjaga kelembapan kulit dan membuat kulit terasa lebih kenyal.\nKeunggulan\nHydrating toner\nMelembapkan kulit\nCepat menyerap\nCocok untuk semua jenis kulit\nHero Ingredients\nHyaluronic Acid\nVitamin B5...",
+    "image": "/images/image38.png"
+  },
+  {
+    "id": "39",
+    "name": "AHC Premium Hydra B5 Cream (50ml).",
+    "brand": "AHC",
+    "category": "Moisturizer",
+    "price": 220000,
+    "description": "Membantu memperbaiki skin barrier.\nMengurangi rasa kering, tertarik, dan iritasi.\nMembuat kulit terasa lebih halus.\nHyaluronic Acid\nMenarik air ke dalam lapisan kulit.\nMemberikan efek kulit lebih kenyal dan lembap.\nCeramide\nMembantu menjaga lapisan pelindung kulit.\nMengurangi kehilangan kelembapan (...",
+    "image": "/images/image39.png"
+  },
+  {
+    "id": "40",
+    "name": "AHC Natural Perfection Fresh Sun Stick 22g SPF50+ PA++++",
+    "brand": "AHC",
+    "category": "Sunscreen",
+    "price": 250000,
+    "description": "deskripsi :\n- Skin Types\nAll Skins (Especially Oily Skin)\n- A non-sticky, fresh feeling portable sun stick\nThis sun stick helps control sebum with a non-sticky fresh texture and leaves a lightweight soft finish on your face and body.\n- Natural origin ingredients for a mild formula\nFormulated with pa...",
+    "image": "/images/image40.png"
+  },
+  {
+    "id": "41",
+    "name": "AHC HYDRA Soother Facial Mask Sheets (Pack of 5)",
+    "brand": "AHC",
+    "category": "Sheet Mask",
+    "price": 269000,
+    "description": "deskripsi : AHC Hydra Soother Mask Benefits : 1. This mask has an ultra rich moisturizing solution that absorbed fast into skin and controlling the moisture balance for dry, oily and sensitive skin. 2. Highly nutritious and moisturizing solution and less irritating texture enhancing and fully hydrat...",
+    "image": "/images/image41.png"
+  },
+  {
+    "id": "42",
+    "name": "Aestura Atobarrier 365 Bubble Cleanser            Bubble cleanser dengan formula lembut yang dirancang untuk kulit sensitif. Membantu membersihkan kotoran dan minyak berlebih sekaligus memperkuat skin barrier.",
+    "brand": "Aestura",
+    "category": "Facial Wash",
+    "price": 255000,
+    "description": "Keunggulan\nCocok untuk kulit sensitif\nBubble foam lembut\nMenjaga hidrasi kulit\nMemperkuat skin barrier\nHero Ingredients\nCeramide\nPanthenol...",
+    "image": "/images/image42.png"
+  },
+  {
+    "id": "43",
+    "name": "Aestura Atobarrier 365 Hydro Essence (150ml).",
+    "brand": "Aestura",
+    "category": "Serum",
+    "price": 280000,
+    "description": "Memperkuat struktur skin barrier.\nMengurangi kehilangan air dari kulit.\nHumectant Complex\nMemberikan hidrasi yang tahan lama.\nFatty Acid & Lipid Complex\nMembantu memperbaiki barrier kulit yang rusak....",
+    "image": "/images/image43.png"
+  },
+  {
+    "id": "44",
+    "name": "Aestura Atobarrier Hydro Essence Toner",
+    "brand": "Aestura",
+    "category": "Toner",
+    "price": 275000,
+    "description": "Essence toner yang memberikan hidrasi intensif dan membantu memperbaiki skin barrier yang rusak akibat paparan lingkungan.\nKeunggulan\nHidrasi intensif\nMemperkuat skin barrier\nCocok untuk kulit sensitif\nFormula ringan\nHero Ingredients\nCeramide\nSqualane...",
+    "image": "/images/image44.png"
+  },
+  {
+    "id": "45",
+    "name": "Aestura Atobarrier 365 Cream (80ml).",
+    "brand": "Aestura",
+    "category": "Moisturizer",
+    "price": 300000,
+    "description": "Menggantikan dan memperkuat lipid alami pada skin barrier.\nMengurangi kehilangan air dari kulit (Trans-Epidermal Water Loss/TEWL).\nMembantu kulit menjadi lebih tahan terhadap iritasi dari lingkungan.\nFatty Acid & Cholesterol\nMeniru komponen alami lapisan pelindung kulit.\nMembantu memperbaiki skin ba...",
+    "image": "/images/image45.png"
+  },
+  {
+    "id": "46",
+    "name": "AESTURA Derma UV365 Barrier Hydro Mineral Sunscreen 20 mL",
+    "brand": "Aestura",
+    "category": "Sunscreen",
+    "price": 160000,
+    "description": "Deskripsi produk : AESTURA Derma UV365 Barrier Hydro Mineral Sunscreen adalah tabir surya bebas pelembap yang memberikan perawatan pelindung kulit di luar perlindungan untuk kulit sensitif, dan memiliki faktor perlindungan matahari SPF 50+/PA++++.\nTelah melewati uji iritasi kulit rendah, uji tanpa b...",
+    "image": "/images/image46.png"
+  },
+  {
+    "id": "47",
+    "name": "Aestura Ceramide Intense Sheet mask (pack of 5)",
+    "brand": "Aestura",
+    "category": "Sheet Mask",
+    "price": 200000,
+    "description": "Deskripsi : Ceramide Intense Sheet Mask\nCeramide sheet mask that provides deep moisture to rough and fragile skin.\nThis sheet mask contains ceramide NP to help strengthen the moisture barrier and provides deep moisturizing to rough, dry skin.\nHow to use\nAfter cleansing and toning the skin, apply the...",
+    "image": "/images/image47.png"
+  },
+  {
+    "id": "48",
+    "name": "Beplain Greenful pH-Balanced Cleansing Foam      Facial cleanser dengan formula pH-balanced yang membantu membersihkan wajah tanpa menghilangkan kelembapan alami kulit.",
+    "brand": "Beplain",
+    "category": "Facial Wash",
+    "price": 170000,
+    "description": "Keunggulan\nLow pH cleanser\nCocok untuk kulit sensitif\nMenenangkan kulit\nMenjaga skin barrier\nHero Ingredients\nMung Bean Extract\nCentella Asiatica...",
+    "image": "/images/image48.png"
+  },
+  {
+    "id": "49",
+    "name": "Beplain Cicaful Ampoule (30ml).",
+    "brand": "Beplain",
+    "category": "Serum",
+    "price": 180000,
+    "description": "Membantu mengurangi peradangan dan kemerahan.\nMempercepat proses pemulihan kulit yang mengalami iritasi.\nMembantu menjaga kesehatan skin barrier.\nMadecassoside\nSenyawa aktif dari Centella yang memiliki sifat anti-inflamasi dan antioksidan.\nMembantu mempercepat regenerasi kulit.\nHumectant Complex\nMen...",
+    "image": "/images/image49.png"
+  },
+  {
+    "id": "50",
+    "name": "Beplain Chamomile pH Balanced Toner",
+    "brand": "Beplain",
+    "category": "Toner",
+    "price": 185000,
+    "description": "Toner dengan kandungan chamomile yang membantu menenangkan kulit, mengurangi kemerahan, dan menjaga keseimbangan pH kulit.\nKeunggulan\nSoothing toner\nMenjaga pH kulit\nCocok untuk kulit sensitif\nHidrasi ringan\nHero Ingredients\nChamomile Extract\nPanthenol...",
+    "image": "/images/image50.png"
+  },
+  {
+    "id": "51",
+    "name": "Beplain Cicaful Calming Gel (80ml).",
+    "brand": "Beplain",
+    "category": "Moisturizer",
+    "price": 180000,
+    "description": "Membantu menenangkan kulit yang meradang.\nMengurangi kemerahan akibat jerawat dan iritasi.\nMendukung proses regenerasi kulit.\nMadecassoside\nKomponen aktif dari Centella yang memiliki efek anti-inflamasi.\nMembantu mempercepat pemulihan skin barrier.\nHumectant Complex\nMenjaga kadar air kulit tanpa mem...",
+    "image": "/images/image51.png"
+  },
+  {
+    "id": "52",
+    "name": "BEPLAIN Mung Bean Cooling Moisture Sunscreen 50ML SPF50+ PA++++",
+    "brand": "Beplain",
+    "category": "Sunscreen",
+    "price": 160000,
+    "description": "deskripsi :\nSunscreen organik dengan efek cooling yang menenangkan dan tidak menyumbat pori.\nTeksturnya ringan, hydrating, dan nyaman tanpa rasa lengket maupun perih di mata.\nPerlindungan maksimal dari UVA & UVB, cocok untuk semua jenis kulit, termasuk berjerawat.\n[Manfaat]\n- Memberikan sensasi cool...",
+    "image": "/images/image52.png"
+  },
+  {
+    "id": "53",
+    "name": "BEPLAIN Multi Hyaluronic Acid Sheet Mask | 1 pcs",
+    "brand": "Beplain",
+    "category": "Sheet Mask",
+    "price": 30000,
+    "description": "Deskripsi :\nManfaat\n- Membantu menjaga kelembapan kulit lebih lama.\n- Warna biru alami berasal dari ekstrak blue agave.\n- Mengandung 8 jenis hyaluronic acid untuk melembapkan setiap lapisan kulit secara mendalam dan padat.\n- Terbuat dari 100% cellulose yang dapat terurai secara alami, masker ini lem...",
+    "image": "/images/image53.png"
+  },
+  {
+    "id": "54",
+    "name": "Bringgreen Tea Tree Cica Trouble Cleansing Foam",
+    "brand": "Bringgreen",
+    "category": "Facial Wash",
+    "price": 155000,
+    "description": "Facial wash yang diformulasikan untuk kulit berminyak dan berjerawat. Membantu membersihkan minyak berlebih dan menjaga kulit tetap segar.\nKeunggulan\nCocok untuk acne-prone skin\nMengontrol minyak\nMenenangkan kulit\nMembersihkan pori\nHero Ingredients\nTea Tree Extract\nCica Complex...",
+    "image": "/images/image54.png"
+  },
+  {
+    "id": "55",
+    "name": "Bringgreen Tea Tree Cica Blemish Serum (25ml).",
+    "brand": "Bringgreen",
+    "category": "Serum",
+    "price": 150000,
+    "description": "Memiliki sifat antibakteri dan anti-inflamasi.\nMembantu mengurangi kemerahan pada jerawat aktif.\nMembantu menjaga kulit tetap bersih dari faktor penyebab jerawat.\nCentella Asiatica\nMenenangkan kulit yang mengalami iritasi.\nMembantu proses pemulihan skin barrier.\nPanthenol (Vitamin B5)\nMembantu menja...",
+    "image": "/images/image55.png"
+  },
+  {
+    "id": "56",
+    "name": "Bringgreen Artemisia Calming Toner 250ml",
+    "brand": "Bringgreen",
+    "category": "Toner",
+    "price": 185000,
+    "description": "Artemisia Calming Toner membantu menenangkan kulit yang terpapar stres lingkungan serta menjaga kelembapan kulit sepanjang hari.\nKeunggulan\nSoothing toner\nCocok untuk kulit sensitif\nMengurangi kemerahan\nMemberikan hidrasi ringan\nHero Ingredients\nArtemisia (Mugwort) Extract\nMembantu menenangkan kulit...",
+    "image": "/images/image56.png"
+  },
+  {
+    "id": "57",
+    "name": "Bringgreen Tea Tree Cica Soothing Cream (75ml).",
+    "brand": "Bringgreen",
+    "category": "Moisturizer",
+    "price": 150000,
+    "description": "Memiliki sifat antibakteri dan anti-inflamasi.\nMembantu mengurangi kemerahan pada jerawat aktif.\nCentella Asiatica\nMenenangkan kulit sensitif.\nMembantu memperbaiki lapisan pelindung kulit.\nPanthenol\nMenjaga kelembapan kulit.\nMembantu mengurangi rasa kering akibat penggunaan obat jerawat....",
+    "image": "/images/image57.png"
+  },
+  {
+    "id": "58",
+    "name": "BRINGGREEN Tea Tree CICA Mineral Sunscreen SPF 50+ PA++++",
+    "brand": "Bringgreen",
+    "category": "Sunscreen",
+    "price": 264000,
+    "description": "deskripsi : Non-Nano Zinc Oxide Face Sun Lotion, Reef Safe Korean Sunscreen for Sensitive Skin, Oil-Free...",
+    "image": "/images/image58.png"
+  },
+  {
+    "id": "59",
+    "name": "Bring Green Tea Tree Cica / Artemisia Calming / Aloe Soothing / Super Lemon Gluthathione / Bamboo Hyalu Fresh Sheet Mask 10 pcs",
+    "brand": "Bringgreen",
+    "category": "Sheet Mask",
+    "price": 615000,
+    "description": "Deskripsi : How to use:Setelah dibersihkan, siapkan kulit Anda dengan toner. Buka kantong, lalu keluarkan masker, dan ratakan di wajah Anda.Istirahatkan selama 10-20 menit dan lepaskan masker.Tepuk-tepuk ringan sisa esens ke dalam kulit. Suitable for:Semua jenis kulit....",
+    "image": "/images/image59.png"
+  },
+  {
+    "id": "60",
+    "name": "Numbuzin No.1 Easy Peasy Cleansing Oil 200ml",
+    "brand": "Numbuzin",
+    "category": "Facial Wash",
+    "price": 215000,
+    "description": "Easy Peasy Cleansing Oil membantu meluruhkan makeup waterproof, sunscreen, serta kotoran yang menumpuk pada pori-pori. Formula ringan mudah diemulsikan dengan air tanpa meninggalkan rasa lengket.\nKeunggulan\nMenghapus makeup waterproof\nMembersihkan komedo dan pori\nTidak meninggalkan residu berminyak\n...",
+    "image": "/images/image60.png"
+  },
+  {
+    "id": "61",
+    "name": "Numbuzin No.3 Skin Softening Serum (50ml).",
+    "brand": "Numbuzin",
+    "category": "Serum",
+    "price": 250000,
+    "description": "Membantu meningkatkan kelembapan dan membuat kulit tampak lebih sehat.\nMendukung proses regenerasi kulit.\nMembantu memperhalus tekstur kulit.\nNiacinamide\nMembantu mencerahkan kulit kusam.\nMembantu menyamarkan bekas jerawat dan warna kulit tidak merata.\nAdenosine\nMembantu menjaga elastisitas kulit da...",
+    "image": "/images/image61.png"
+  },
+  {
+    "id": "62",
+    "name": "Numbuzin No.1 Pure-Full Calming Herb Toner 300ml",
+    "brand": "Numbuzin",
+    "category": "Toner",
+    "price": 215000,
+    "description": "Toner herbal yang diformulasikan untuk membantu menenangkan kulit sensitif dan menjaga keseimbangan kelembapan kulit.\nKeunggulan\nMenenangkan kemerahan\nMembantu memperkuat skin barrier\nRingan dan cepat meresap\nCocok untuk kulit sensitif\nHero Ingredients\nHeartleaf Extract\nMembantu menenangkan kulit.\nL...",
+    "image": "/images/image62.png"
+  },
+  {
+    "id": "63",
+    "name": "Numbuzin No.3 Velvet Beauty Cream (60ml).",
+    "brand": "Numbuzin",
+    "category": "Moisturizer",
+    "price": 220000,
+    "description": "Membantu memperbaiki tekstur kulit.\nMendukung kelembapan dan meningkatkan tampilan kulit lebih sehat.\nNiacinamide\nMembantu mencerahkan kulit kusam.\nMembantu menyamarkan bekas jerawat dan hiperpigmentasi.\nMoisturizing Complex\nMenjaga kelembapan agar kulit tampak lebih kenyal....",
+    "image": "/images/image63.png"
+  },
+  {
+    "id": "64",
+    "name": "Numbuzin No. 1 Clear Filter Sun Essence 50ml",
+    "brand": "Numbuzin",
+    "category": "Sunscreen",
+    "price": 253500,
+    "description": "Deskripsi : 253.500\n- Cocok untuk semua jenis kulit, khususnya kulit berminyak, kombinasi, sensitif, dan kering\nDitargetkan untuk\n-Memberikan perlindungan kulit yang kuat dan tahan lama\n-Menenangkan kulit\n-Menghidrasi kulit\n-Mendinginkan kulit...",
+    "image": "/images/image64.png"
+  },
+  {
+    "id": "65",
+    "name": "Abib Mild Acidic pH Sheet Mask | 1 pcs",
+    "brand": "Numbuzin",
+    "category": "Sheet Mask",
+    "price": 25000,
+    "description": "deskripsi :\nAbib Mild Acidic pH Sheet Mask\n1. Masker yang tipis, sehingga ringan di kulit\n2. Efek menutrisi instan dan long-lasting\n3. Meningkatkan elastisitas kulit dan penyerapan serum, masker mulai mengencang begitu diaplikasikan.\nTersedia 2 opsi:\n1. Aqua Fit\n2. Jericho Rose Fit\nPENGGUNAAN:\n1. Aq...",
+    "image": "/images/image65.png"
+  },
+  {
+    "id": "66",
+    "name": "Abib Mild Acidic pH Foam Cleanser Gentle Foam 150ml",
+    "brand": "Abib",
+    "category": "Facial Wash",
+    "price": 180000,
+    "description": "Abib Mild Acidic pH Foam Cleanser membersihkan kulit dengan pH yang menyerupai kondisi alami kulit sehingga membantu menjaga keseimbangan skin barrier dan kelembapan wajah.\nKeunggulan\npH seimbang\nCocok untuk kulit sensitif\nTidak menyebabkan kulit terasa tertarik\nCocok untuk penggunaan sehari-hari\nHe...",
+    "image": "/images/image66.png"
+  },
+  {
+    "id": "67",
+    "name": "Abib Heartleaf Essence Calming Pump (50ml).",
+    "brand": "Abib",
+    "category": "Serum",
+    "price": 240000,
+    "description": "Memiliki sifat anti-inflamasi dan antioksidan.\nMembantu menenangkan kulit yang mudah iritasi.\nMembantu mengurangi kemerahan akibat jerawat atau sensitivitas.\nHyaluronic Acid\nMenjaga hidrasi dan membuat kulit terasa lebih lembut.\nBotanical Extract\nMembantu memberikan perlindungan dari stres lingkunga...",
+    "image": "/images/image67.png"
+  },
+  {
+    "id": "68",
+    "name": "Abib Jericho Rose Bifida Toner Skin Booster 200ml",
+    "brand": "Abib",
+    "category": "Toner",
+    "price": 245000,
+    "description": "Toner dengan kombinasi Bifida Ferment dan Jericho Rose yang membantu menjaga elastisitas kulit serta meningkatkan hidrasi kulit.\nKeunggulan\nHydrating toner\nMembantu memperkuat skin barrier\nMenjaga elastisitas kulit\nCocok untuk kulit kering\nHero Ingredients\nBifida Ferment Lysate\nMembantu memperkuat s...",
+    "image": "/images/image68.png"
+  },
+  {
+    "id": "69",
+    "name": "Abib Jericho Rose Crème Nutrition Tube (75ml).",
+    "brand": "Abib",
+    "category": "Moisturizer",
+    "price": 250000,
+    "description": "Tanaman yang dikenal mampu bertahan di lingkungan sangat kering sehingga sering digunakan sebagai bahan pelembap.\nMembantu menjaga kadar air kulit dan membuat kulit terasa lebih lembut.\nHyaluronic Acid\nMengikat air pada lapisan kulit sehingga kulit tampak lebih plump dan sehat.\nCeramide\nMembantu mem...",
+    "image": "/images/image69.png"
+  },
+  {
+    "id": "70",
+    "name": "ABIB Airy Sunstick SPF50+ PA++++ 22g",
+    "brand": "Abib",
+    "category": "Sunscreen",
+    "price": 169000,
+    "description": "deskripsi : Sunstick ringan dan tidak berminyak yang menawarkan perlindungan matahari tingkat tinggi dengan hasil akhir bercahaya alami. Dirancang untuk pengaplikasian cepat dan mudah diaplikasikan ulang, sunstick ini menyatu dengan sempurna di semua jenis kulit tanpa meninggalkan noda putih atau le...",
+    "image": "/images/image70.png"
+  },
+  {
+    "id": "71",
+    "name": "Abib Mild Acidic pH Sheet Mask | 1 pcs",
+    "brand": "Abib",
+    "category": "Sheet Mask",
+    "price": 25000,
+    "description": "deskripsi :\nAbib Mild Acidic pH Sheet Mask\n1. Masker yang tipis, sehingga ringan di kulit\n2. Efek menutrisi instan dan long-lasting\n3. Meningkatkan elastisitas kulit dan penyerapan serum, masker mulai mengencang begitu diaplikasikan.\nTersedia 2 opsi:\n1. Aqua Fit\n2. Jericho Rose Fit\nPENGGUNAAN:\n1. Aq...",
+    "image": "/images/image71.png"
+  },
+  {
+    "id": "72",
+    "name": "Medicube Red Foam Cleanser 120ml",
+    "brand": "Medicube",
+    "category": "Facial Wash",
+    "price": 200000,
+    "description": "Red Foam Cleanser memberikan perawatan pembersihan mendalam untuk membantu meredakan kulit berjerawat. Diformulasikan dengan Salicylic Acid yang membantu membersihkan pori-pori, mengangkat sel kulit mati, dan mengontrol sebum berlebih.\nKeunggulan\nDeep cleansing\nMembantu mengatasi jerawat\nMengontrol ...",
+    "image": "/images/image72.png"
+  },
+  {
+    "id": "73",
+    "name": "Medicube PDRN Pink Peptide Serum (30ml).",
+    "brand": "Medicube",
+    "category": "Serum",
+    "price": 300000,
+    "description": "Membantu mendukung proses regenerasi kulit.\nMembantu memperbaiki tampilan kulit yang tampak lelah.\nMembantu meningkatkan tampilan kulit lebih sehat dan bercahaya.\nPeptide Complex\nMembantu menjaga elastisitas dan kekencangan kulit.\nMembantu mengurangi tampilan garis halus.\nNiacinamide\nMembantu mencer...",
+    "image": "/images/image73.png"
+  },
+  {
+    "id": "74",
+    "name": "Medicube Triple Collagen Toner 140ml   Estimasi",
+    "brand": "Medicube",
+    "category": "Toner",
+    "price": 265000,
+    "description": "Triple Collagen Toner membantu meningkatkan elastisitas kulit dan memberikan hidrasi mendalam. Formula kolagen membantu membuat kulit tampak lebih kenyal, sehat, dan bercahaya.\nKeunggulan\nMembantu meningkatkan elastisitas kulit\nMemberikan efek kulit lebih kenyal\nHidrasi mendalam\nMembantu mengurangi ...",
+    "image": "/images/image74.png"
+  },
+  {
+    "id": "75",
+    "name": "Medicube Collagen Jelly Cream (110ml).",
+    "brand": "Medicube",
+    "category": "Moisturizer",
+    "price": 260000,
+    "description": "Membantu menjaga kelembapan kulit.\nMemberikan efek kulit terasa lebih kenyal dan halus.\nNiacinamide\nMembantu mencerahkan kulit kusam.\nMembantu menyamarkan bekas jerawat dan warna kulit tidak merata.\nHumectant Complex\nMembantu menarik dan mempertahankan kadar air dalam kulit....",
+    "image": "/images/image75.png"
+  },
+  {
+    "id": "76",
+    "name": "Medicube Collagen Firming Sunscreen 50ml | Kulit Berseri | Mengangkat | Mencerahkan | Tone Up",
+    "brand": "Medicube",
+    "category": "Sunscreen",
+    "price": 162000,
+    "description": "Deskripsi : Medicube Collagen Firming Sunscreen 50ml adalah tabir surya dengan formula inovatif yang tidak hanya memberikan perlindungan dari sinar UV, tetapi juga membantu merawat dan memperbaiki kondisi kulit secara menyeluruh.\nDengan kandungan kolagen yang tinggi, sunscreen ini membantu meningkat...",
+    "image": "/images/image76.png"
+  },
+  {
+    "id": "77",
+    "name": "Medicube Collagen Lifting Mask (5 sheet)",
+    "brand": "Medicube",
+    "category": "Sheet Mask",
+    "price": 450000,
+    "description": "Deskripsi : diperkaya Triple Collagen Complex & 8 jenis Hyaluronic Aciduntuk mengencangkan, melembapkan, dan memberi efek lifting secara instan. Lembaran masker vegan yang tipis membalut wajah sempurna, membantu essence meresap maksimal. Kulit terasa kenyal, halus, dan bercahaya hanya dalam sekali p...",
+    "image": "/images/image77.png"
+  },
+  {
+    "id": "78",
+    "name": "AHC",
+    "brand": "AHC",
+    "category": "Facial Wash",
+    "price": 290000,
+    "description": "Peony Bright Deep Cleansing Foam Estimasi Harga Jual Indonesia: ± Rp290.000 – Rp350.000\nDeskripsi\nPeony Bright Deep Cleansing Foam merupakan facial cleanser premium dari AHC yang diformulasikan untuk membersihkan wajah secara mendalam sekaligus membantu membuat kulit tampak lebih cerah dan segar. Cl...",
+    "image": "/images/image78.png"
+  },
+  {
+    "id": "79",
+    "name": "AHC Aqualuronic Serum (30ml).",
+    "brand": "AHC",
+    "category": "Serum",
+    "price": 180000,
+    "description": "Membantu menarik dan mempertahankan air pada kulit.\nMemberikan efek plump dan mengurangi tampilan kulit kering.\nPanthenol (Vitamin B5)\nMembantu memperkuat skin barrier.\nMenenangkan kulit yang mengalami iritasi ringan.\nCeramide\nMembantu mengunci kelembapan dan menjaga lapisan pelindung kulit....",
+    "image": "/images/image79.png"
+  },
+  {
+    "id": "80",
+    "name": "AHC Aqualuronic Toner 140ml   Estimasi",
+    "brand": "AHC",
+    "category": "Toner",
+    "price": 195000,
+    "description": "Aqualuronic Toner merupakan toner hidrasi yang menggabungkan manfaat air laut dalam (deep sea water) dan hyaluronic acid untuk memberikan kelembapan maksimal pada kulit. Cocok digunakan untuk kulit yang terasa kering dan kusam.\nKeunggulan\nHidrasi tahan lama\nMembantu membuat kulit terasa lebih kenyal...",
+    "image": "/images/image80.png"
+  },
+  {
+    "id": "81",
+    "name": "AHC Aqualuronic Cream (50ml).",
+    "brand": "AHC",
+    "category": "Moisturizer",
+    "price": 180000,
+    "description": "Menarik dan mengikat air pada kulit.\nMembuat kulit tampak lebih kenyal dan segar.\nMembantu mengurangi rasa kering dan kulit tertarik.\nCeramide\nMembantu memperkuat skin barrier.\nMenjaga kelembapan agar tidak mudah menguap.\nVitamin Complex\nMembantu menjaga kulit tetap sehat dan bercahaya....",
+    "image": "/images/image81.png"
+  },
+  {
+    "id": "82",
+    "name": "AHC Natural Perfection Double Shield Sun Stick 22g SPF50+ PA++++",
+    "brand": "AHC",
+    "category": "Sunscreen",
+    "price": 239000,
+    "description": "Deskripsi : AHC NATURAL PERFECTION SUN-STICK 22G/ SUNBLOCK KOREA/ SUNSCREEN/ STICK SUNSCREEN/ AHC Natural Perfection Double Shield Sun Stick SPF 50+ PA++++\n- A non-sticky, fresh feeling portable sun stick\nThis sun stick helps control sebum with a non-sticky fresh texture and leaves a lightweight sof...",
+    "image": "/images/image82.png"
+  }
+]
