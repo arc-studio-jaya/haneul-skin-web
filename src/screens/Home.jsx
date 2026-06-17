@@ -43,10 +43,11 @@ export default function Home({ t, onSelectProduct, onSelectFilter, wishlist, tog
 
   return (
     <div className="scroll-area fade-in">
-      <div style={{ background: 'var(--color-white)', padding: '16px 20px', position: 'sticky', top: 0, zIndex: 30, borderBottom: '1px solid rgba(0,0,0,0.05)' }}>
-        <div style={{ display: 'flex', alignItems: 'center', background: 'var(--color-bg)', padding: '10px 16px', borderRadius: '30px' }}>
+      <div style={{ background: 'var(--color-white)', padding: 'max(16px, env(safe-area-inset-top)) 20px 16px', position: 'sticky', top: 0, zIndex: 30, borderBottom: '1px solid rgba(0,0,0,0.05)', display: 'flex', alignItems: 'center', gap: '16px' }}>
+        <img src="/images/haneul_logo.png" alt="Haneul Skin" style={{ height: '24px', objectFit: 'contain', cursor: 'pointer' }} onClick={() => window.scrollTo({top:0, behavior:'smooth'})} />
+        <div style={{ display: 'flex', alignItems: 'center', background: 'var(--color-bg)', padding: '10px 16px', borderRadius: '30px', flex: 1 }}>
           <SearchIcon />
-          <input type="text" style={{ border: 'none', background: 'transparent', outline: 'none', flex: 1, paddingLeft: '8px', fontSize: '13px', fontFamily: 'var(--font-sans)' }} placeholder={t.search_placeholder} value={search} onChange={(e) => setSearch(e.target.value)} />
+          <input type="text" aria-label="Search" style={{ border: 'none', background: 'transparent', outline: 'none', flex: 1, paddingLeft: '8px', fontSize: '13px', fontFamily: 'var(--font-sans)' }} placeholder={t.search_placeholder} value={search} onChange={(e) => setSearch(e.target.value)} />
         </div>
       </div>
 
